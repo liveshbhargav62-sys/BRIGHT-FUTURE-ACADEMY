@@ -4,78 +4,126 @@
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    text-align: center;
+html {
+    scroll-behavior: smooth;
 }
 
+body {
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+    background: #f8fafc;
+}
+
+/* Navigation */
 header {
     background: #172554;
     color: white;
-    padding: 20px;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
-nav {
-    margin-top: 15px;
+header h2 {
+    font-size: 23px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 10px;
+    margin-left: 18px;
 }
 
+/* Hero section */
 .hero {
-    background: #dbeafe;
-    padding: 80px 20px;
+    background: linear-gradient(120deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
 }
 
 .hero h1 {
-    font-size: 35px;
-    margin-bottom: 15px;
+    font-size: 42px;
+    margin-bottom: 20px;
 }
 
 .hero p {
-    margin-bottom: 25px;
+    font-size: 18px;
+    margin-bottom: 30px;
 }
 
 .btn {
-    background: #2563eb;
-    color: white;
-    padding: 12px 25px;
+    display: inline-block;
+    background: #fbbf24;
+    color: #172554;
+    padding: 14px 28px;
     text-decoration: none;
-    border-radius: 5px;
+    border-radius: 6px;
+    font-weight: bold;
 }
 
+/* General sections */
 section {
-    padding: 45px 20px;
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Courses */
+#courses {
+    background: #eff6ff;
 }
 
 .course {
     display: inline-block;
-    background: #eff6ff;
-    padding: 25px;
-    margin: 10px;
-    border-radius: 8px;
+    width: 250px;
+    background: white;
+    padding: 35px 20px;
+    margin: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000010;
+    font-weight: bold;
+}
+
+/* Contact */
+#contact {
+    background: white;
 }
 
 footer {
     background: #172554;
     color: white;
-    padding: 20px;
+    text-align: center;
+    padding: 25px;
 }
 
+/* Mobile responsive */
 @media (max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
     nav a {
         display: inline-block;
         margin: 8px;
     }
 
     .hero h1 {
-        font-size: 26px;
+        font-size: 30px;
     }
 
     .course {
-        display: block;
+        width: 100%;
+        margin: 10px 0;
     }
 }
