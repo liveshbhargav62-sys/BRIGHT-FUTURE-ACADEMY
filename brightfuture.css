@@ -127,3 +127,64 @@ footer {
         margin: 10px 0;
     }
 }
+/* Contact */
+#contact {
+    background: white;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .course {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+.course button,
+#course-details button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.course button:hover,
+#course-details button:hover {
+    background: #172554;
+}
+
+#course-details {
+    background: white;
+    max-width: 600px;
+    margin: 25px auto 0;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #00000015;
+}
