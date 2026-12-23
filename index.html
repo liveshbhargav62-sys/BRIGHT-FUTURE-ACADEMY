@@ -29,12 +29,39 @@
         and expert guidance to students.</p>
     </section>
 
-    <section id="courses">
-        <h2>Our Courses</h2>
-        <div class="course">Mathematics</div>
-        <div class="course">Science</div>
-        <div class="course">Computer Science</div>
-    </section>
+   <section id="courses">
+    <h2>Our Courses</h2>
+
+    <div class="course">
+        <h3>Mathematics</h3>
+        <p>Learn mathematics with expert guidance.</p>
+        <button onclick="showCourse('math')">
+            View Details
+        </button>
+    </div>
+
+    <div class="course">
+        <h3>Science</h3>
+        <p>Explore physics, chemistry and biology.</p>
+        <button onclick="showCourse('science')">
+            View Details
+        </button>
+    </div>
+
+    <div class="course">
+        <h3>Computer Science</h3>
+        <p>Learn computers and programming.</p>
+        <button onclick="showCourse('computer')">
+            View Details
+        </button>
+    </div>
+
+    <div id="course-details" style="display:none;">
+        <h3 id="course-title"></h3>
+        <p id="course-description"></p>
+        <button onclick="closeCourse()">Close</button>
+    </div>
+</section>
 
     <section id="contact">
         <h2>Contact Us</h2>
@@ -49,6 +76,6 @@
     <footer>
         <p>© 2026 Bright Future Academy</p>
     </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
